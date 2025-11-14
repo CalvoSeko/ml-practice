@@ -1,0 +1,5 @@
+plan:
+1. learn algo
+2. implement algo from scratch
+3. check algo from scikit learn
+4. compare results
